@@ -1,0 +1,412 @@
+{
+  "color": {
+    "$type": "color",
+    "light": {
+      "background": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039215686274,
+            0.9137254901960784,
+            0.8980392156862745
+          ],
+          "alpha": 1
+        }
+      },
+      "onBackground": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.09019607843137255,
+            0.10588235294117647,
+            0.11372549019607843
+          ],
+          "alpha": 1
+        }
+      },
+      "surface": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9647058823529412,
+            0.9686274509803922,
+            0.9490196078431372
+          ],
+          "alpha": 1
+        }
+      },
+      "primary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.40784313725490196,
+            0.3411764705882353,
+            0.0
+          ],
+          "alpha": 1
+        }
+      },
+      "onPrimary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1
+        }
+      },
+      "error": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6274509803921569,
+            0.1568627450980392,
+            0.19215686274509805
+          ],
+          "alpha": 1
+        }
+      },
+      "onError": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1
+        }
+      },
+      "surfaceVariant": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8549019607843137,
+            0.8666666666666667,
+            0.8352941176470589
+          ],
+          "alpha": 1
+        }
+      },
+      "onSurfaceVariant": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.09019607843137255,
+            0.10588235294117647,
+            0.11372549019607843
+          ],
+          "alpha": 1
+        }
+      },
+      "secondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0196078431372549,
+            0.4,
+            0.4235294117647059
+          ],
+          "alpha": 1
+        }
+      },
+      "onSecondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1
+        }
+      },
+      "pending": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6274509803921569,
+            0.1568627450980392,
+            0.19215686274509805
+          ],
+          "alpha": 1
+        }
+      },
+      "onPending": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1
+        }
+      },
+      "outline": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3137254901960784,
+            0.3411764705882353,
+            0.34509803921568627
+          ],
+          "alpha": 1
+        }
+      },
+      "onSurface": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.09019607843137255,
+            0.10588235294117647,
+            0.11372549019607843
+          ],
+          "alpha": 1
+        }
+      }
+    },
+    "dark": {
+      "background": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0784313725490196,
+            0.08627450980392157,
+            0.09803921568627451
+          ],
+          "alpha": 1
+        }
+      },
+      "onBackground": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764705882353,
+            0.9490196078431372,
+            0.9372549019607843
+          ],
+          "alpha": 1
+        }
+      },
+      "surface": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10980392156862745,
+            0.12549019607843137,
+            0.1450980392156863
+          ],
+          "alpha": 1
+        }
+      },
+      "primary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9137254901960784,
+            0.9803921568627451,
+            0.2196078431372549
+          ],
+          "alpha": 1
+        }
+      },
+      "onPrimary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10588235294117647,
+            0.12941176470588237,
+            0.027450980392156862
+          ],
+          "alpha": 1
+        }
+      },
+      "error": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.5568627450980392,
+            0.5686274509803921
+          ],
+          "alpha": 1
+        }
+      },
+      "onError": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.27058823529411763,
+            0.09803921568627451,
+            0.10588235294117647
+          ],
+          "alpha": 1
+        }
+      },
+      "surfaceVariant": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.18823529411764706,
+            0.2235294117647059,
+            0.25098039215686274
+          ],
+          "alpha": 1
+        }
+      },
+      "onSurfaceVariant": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764705882353,
+            0.9490196078431372,
+            0.9372549019607843
+          ],
+          "alpha": 1
+        }
+      },
+      "secondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4117647058823529,
+            0.8862745098039215,
+            0.8941176470588236
+          ],
+          "alpha": 1
+        }
+      },
+      "onSecondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.023529411764705882,
+            0.1843137254901961,
+            0.21176470588235294
+          ],
+          "alpha": 1
+        }
+      },
+      "pending": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.5568627450980392,
+            0.5686274509803921
+          ],
+          "alpha": 1
+        }
+      },
+      "onPending": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.27058823529411763,
+            0.09803921568627451,
+            0.10588235294117647
+          ],
+          "alpha": 1
+        }
+      },
+      "outline": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6627450980392157,
+            0.6901960784313725,
+            0.7098039215686275
+          ],
+          "alpha": 1
+        }
+      },
+      "onSurface": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764705882353,
+            0.9490196078431372,
+            0.9372549019607843
+          ],
+          "alpha": 1
+        }
+      }
+    }
+  },
+  "typography": {
+    "bodyMedium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "sans-serif",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "lineHeight": 1.58,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "labelMedium": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "sans-serif",
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "lineHeight": 1.4,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "titleSmall": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "sans-serif",
+        "fontSize": {
+          "value": 16,
+          "unit": "px"
+        },
+        "fontWeight": 650,
+        "lineHeight": 1.35,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "shape": {
+    "small": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    },
+    "medium": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    },
+    "large": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    }
+  }
+}

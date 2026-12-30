@@ -1,0 +1,156 @@
+{
+  "card": {
+    "log_id": "cyberpunk_v2_day",
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "vertical",
+          "width": {
+            "type": "match_parent"
+          },
+          "height": {
+            "type": "wrap_content"
+          },
+          "items": [
+            {
+              "type": "container",
+              "orientation": "horizontal",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "items": [
+                {
+                  "type": "text",
+                  "text": "▎",
+                  "text_color": "@{jd_day_chip_fg}",
+                  "font_size": 16,
+                  "font_size_unit": "sp",
+                  "font_weight": "bold",
+                  "width": {
+                    "type": "wrap_content",
+                    "constrained": true
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left"
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_day_title}",
+                  "text_color": "@{jd_day_chip_fg}",
+                  "font_size": 18,
+                  "font_size_unit": "sp",
+                  "font_weight": "bold",
+                  "width": {
+                    "type": "wrap_content",
+                    "constrained": true
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left"
+                },
+                {
+                  "type": "text",
+                  "text": "@{jd_day_detail}",
+                  "text_color": "@{jd_day_chip_fg}",
+                  "font_size": 12,
+                  "font_size_unit": "sp",
+                  "font_weight": "medium",
+                  "width": {
+                    "type": "match_parent",
+                    "weight": 1
+                  },
+                  "height": {
+                    "type": "wrap_content"
+                  },
+                  "font_family": "sans-serif",
+                  "text_alignment_horizontal": "left"
+                },
+                {
+                  "type": "image",
+                  "image_url": "jdtheme://local/assets/date-hazard-detail.png",
+                  "width": {
+                    "type": "fixed",
+                    "value": 37
+                  },
+                  "height": {
+                    "type": "fixed",
+                    "value": 11
+                  },
+                  "scale": "fit",
+                  "visibility": "@{jd_today_visibility}"
+                }
+              ],
+              "content_alignment_vertical": "center",
+              "background": [
+                {
+                  "type": "solid",
+                  "color": "@{jd_day_chip_bg}"
+                }
+              ],
+              "paddings": {
+                "left": 3,
+                "top": 9,
+                "right": 10,
+                "bottom": 8
+              },
+              "item_spacing": 6
+            },
+            {
+              "type": "text",
+              "text": "@{jd_day_empty_text}",
+              "text_color": "@{jd_local_sub}",
+              "font_size": 14,
+              "font_size_unit": "sp",
+              "font_weight": "regular",
+              "font_family": "sans-serif",
+              "width": {
+                "type": "match_parent"
+              },
+              "height": {
+                "type": "wrap_content"
+              },
+              "visibility": "@{jd_day_empty_visibility}",
+              "text_alignment_horizontal": "left",
+              "paddings": {
+                "left": 12,
+                "top": 12,
+                "right": 12,
+                "bottom": 12
+              },
+              "margins": {
+                "left": 0,
+                "top": 7,
+                "right": 0,
+                "bottom": 7
+              },
+              "background": [
+                {
+                  "type": "solid",
+                  "color": "@{jd_surface}"
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "log_id": "open_day",
+              "typed": {
+                "type": "custom"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

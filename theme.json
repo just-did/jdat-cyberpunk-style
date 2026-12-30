@@ -1,0 +1,15 @@
+{
+  "metadataVersion": 1,
+  "id": "justdid.cyberpunk",
+  "name": "赛博朋克风格",
+  "author": "JustDid",
+  "description": "黑黄工业警示色、方正布局、青色时间与明确记录状态。",
+  "version": 1,
+  "displayVersion": "1.0.0",
+  "minAppVersionCode": 8,
+  "requiredCapabilities": [
+    "diary.dynamic.v1",
+    "layout.visual.v2",
+    "assets.local.v1"
+  ]
+}
