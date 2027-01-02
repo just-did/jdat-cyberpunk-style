@@ -122,7 +122,7 @@
               "visibility": "@{jd_day_empty_visibility}",
               "text_alignment_horizontal": "left",
               "paddings": {
-                "left": 12,
+                "left": 24,
                 "top": 12,
                 "right": 12,
                 "bottom": 12
