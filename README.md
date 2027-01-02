@@ -5,7 +5,7 @@
 Industrial black and yellow, angular panels, and cyan diary timestamps.
 
 - 主题 ID：justdid.cyberpunk
-- 版本：1.0.0（正式初版；发布状态以 Releases 为准）
+- 源码版本：1.0.1（修复今天无记录时的空态文字与日报正文列对齐；正式发布状态以 Releases 为准）
 - 作者：JustDid
 - 兼容：支持 JustDid Android versionCode 8 及以上（公开 v1.3.0 起）。
 - 许可证：[Apache-2.0](LICENSE) · [声明](NOTICE) · [素材来源](assets-provenance.md)
